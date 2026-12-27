@@ -1,0 +1,16 @@
+{
+  "name": "advanced-json-studio",
+  "owner": {
+    "name": "Advanced JSON Studio",
+    "url": "https://advancedjsonstudio.com"
+  },
+  "description": "JSON tools for Claude Code",
+  "plugins": [
+    {
+      "name": "json-studio",
+      "description": "Outline, query, compare, repair and convert JSON files of any size without reading them into the conversation. Runs on your computer.",
+      "category": "development",
+      "source": "./"
+    }
+  ]
+}

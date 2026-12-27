@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "advanced-json-studio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "advanced-json-studio-cli@2027.0.2",
+        "mcp"
+      ]
+    }
+  }
+}
