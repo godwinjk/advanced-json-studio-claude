@@ -15,6 +15,9 @@ Ask as usual: "What is in orders.json?", "What changed between these two files?"
 - **Privacy:** the program reads your files on your computer and doesn't upload them. Claude sees what it returns, as with
   anything it reads. Once a day it reads the free limits from our server, sending only its name and version. There are no
   usage statistics. [More](https://advancedjsonstudio.com/cli/#privacy)
+- **Services it contacts:** npm, to get the program; our server, once a day, as above; and Polar, our payment partner,
+  only if you activate a Pro key: it gets the key and this computer's name. Your key and email are then saved on this
+  computer. Your JSON is not sent to any of them.
 
 The files here are MIT; the program has [its own licence](https://advancedjsonstudio.com/cli/LICENSE.txt). The version with the tools as an MCP server
 is in the [main folder](https://github.com/godwinjk/advanced-json-studio-claude) of this repository.

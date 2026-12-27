@@ -18,6 +18,9 @@ Then ask as usual: "What is in orders.json?", "What changed between these two fi
 - **Privacy:** the tools read your files on your computer and don't upload them. Claude sees what the tools return,
   as with anything it reads. Once a day the tools read the free limits from our server, sending
   only their name and version. There are no usage statistics.
+- **Services it contacts:** npm or our website, to get the program; our server, once a day, as above; and Polar, our
+  payment partner, only if you activate a Pro key: it gets the key and this computer's name. Your key and email are then
+  saved on this computer. Your JSON is not sent to any of them.
 
 ## What is in here
 
